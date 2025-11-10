@@ -1,0 +1,94 @@
+11/08/2025 - CISSP - 45 minutos;
+
+1.7 - Identity, analyze, assess, prioritize, and implement Business Continuity (BC) requirements
+
+Business Impact Analysis (BIA):
+	Identifica os sistemas e serviços que o negócio depende e avalia os impactos que um interrupção podem causar, incluindo impactos em processos de negócio como contas a receber e vendas.
+	
+	Passo 1: Identificação das prioridades
+	Passo 2: Identificação de riscos
+	Passo 3: Avaliação de probabilidade
+	Passo 4: Priorização de recursos
+		Decidir quais sistemas e serviços que você precisa para ter as coisas rodando novamente (pense em serviços de TI fundamentais como rede e diretórios, que outros sistemas dependem.)
+		Priorize a ordem de quais sistemas críticos e serviços serão recuperados e colocados online.
+	
+	Como parte do BIA, estabeleça:
+		Recovery Time Objects (RTO):
+			Quanto tempo leva para ser recuperado; tempo máximo de tolerância para recuperar sistemas para um nível de serviço definido. 
+		
+		Recovery Point Objetive (RPO):
+			O tempo máximo de perca de dados tolerável medido em tempo
+			
+		Maximum Tolerable Downtime (MTD) or maximum allowable downtime (MAD):
+			O tempo maximo que uma organização podem sofrer a perca de caminhos criticos ou funções criticas antes de deixar de ser uma empresa viavel; quanto tempo uma empresa pode sobreviver com uma interrupção dos seus serviços criticos.
+			
+			Qual o custo do downtime e da recuperaçã;
+			
+	Continuity planning: 
+		As primeiras duas fases do processo de BCP(escopo de projeto e planejamento e a análise de impacto de negócio) focado em determinar como o processo de BCP vai funcionar e priorizando a avaliação de negócio que precisa ser protegida contra interrupção. 
+		
+			A próxima fase do desenvolvimento do BCP, "Continuity Planning", foca no desenvolvimento e implementação de uma estratégia de continuidade para minimizar o impacto que riscos concretizados possam ter sobre ativos protegidos.
+			
+			Existem duas fases/subtarefas primarias que nvolvem o plano de continuidade:
+				Strategy Development (Desenvolvimento de estratégia): 
+					Nessa fase, o time de BCP vai determinar quais riscos que eles vão mitigar.
+					
+				Provisions and Processes:
+					Nessa fase, o time vai desenhar mecanismos e processos que vão mitigar os riscos identificados. 
+				
+			O objetivo desse processo é criar um Plano de Continuidade de Operação (Continuity of Operations plan - COOP), que foca em como uma organização vai lidar com funções críticas de negócio logo após a ocorrência de uma interrupção e por até um mês de operações interrompidas. 
+			
+		Aprovação e implementação:
+			O plano de continuidade de negócio (BCP) precisa da aprovação da alta administração (deve ser endossado pelo executivo máximo da organização).
+			
+			O time de BCP deve criar e implementar uma agenda e todas as pessoas envolvidas devem receber treinamento sobre o plano.
+			
+	Business Continuity Plan (BCP):
+		Envolve avaliar o risco para processos da organização e criar políticas, planos e procedimentos para minimizar os impactos que esses riscos podem causar na organização se eles acabarem ocorrendo. 
+		
+			BCP é usado para manter a continuidade da operação de um negócio no caso de uma emergência, com o objetivo de implementar uma combinação de políticas, procedimento e processos. 
+			
+			Continuidade de Negócios requer muito planejamento e preparação; a implementação de processos de continuidade de negócios ocorre com pouca frequência.
+			
+			Os principais aspectos da continuidade de negócios são:
+				Resiliência (e.g: dentro de um Data Center e entre locais ou data centers)
+				Recuperação: Se um serviço se tornar indisponível, você precisa recuperar o mais rápido possível;
+				Contingencia: Um último recurso no caso da resiliência e recuperação não serem efetivos. 
+				
+			O processo do BCP possui 4 principais etapas: 
+				a: Escopo de projeto e planejamento
+				b: Analise de impacto de negocio
+				c: Planejamento de Continuidade
+				d: Aprovação e implementação
+		
+		Escopo de projeto e Planejamento:
+			Desenvolver um escopo de projeto e planejamento inicia em conseguir suporte do time de gerenciamento, fazer um caso de uso (custo, analise de beneficios, regulação ou razões de compliance, etc) e conseguir aprovações para seguir em frente.
+			
+				Em seguida, você precisa formar um time com representantes tanto da área de negocios assim como da área de TI.
+				
+				Em seguida, inicie com uma declara de política de continuidade de negócios, faça a condução de uma análise de impacto de negócio e desenvolva os componentes a seguir:
+					Controles de prevenção;
+					Relocação;
+					O plano de continuidade atual;
+					Testando;
+					Treinamento e manutenção.
+					
+			BCP vs DR:
+			
+				Atividades de BCP são tipicamente focadas em um alto nível e centralizadas em processos de negócio e operações;
+				
+				Plano de DR (Disaster Recovery) tendem a serem mais táticos e descreverem atividades técnicas como a recuperação de sites, backups e tolerância de falhas.
+				
+			O objetivo geral do BCP, é fornecer uma rápida, calma e eficiente resposta para um evento de emergência para melhorar a habilidade da empresa em se recuperar rapidamente de um evento de interrupção.
+			
+	1.7.2 External Dependencies
+	
+		É importante explorar papéis e responsabilidades de parceiros externos e fornecedores como parte do processo de BCP para entender como essas organizações/serviços vão impactar seu plano de contingencia da organização.
+		
+			A análise de contingências de terceiros inclui (mas não se limita a) fornecedores de hardware e software críticos, serviços em nuvem, questões legais/regulatórias, etc.
+		
+1.8 Contribute to and enforce personnel security policies and procedures 
+
+	Pessoas segue sendo consideradas o elemento mais fraco em qualquer solução de segurança. Não importa se controles físicos ou lógicos são implementados, humanos podem encontrar uma maneira de evita-los ou desativa-los. 
+	
+	Atores maliciosos estão atingindo atingindo dia após dia usuarios 
